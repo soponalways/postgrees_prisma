@@ -4,11 +4,11 @@ async function main() {
     // Create a new user with a post
     const user = await prisma.user.create({
         data: {
-            name: 'Alice',
-            email: 'alice@prisma.io',
+            name: 'Sopon',
+            email: 'soponislam132s@gmail.com',
             posts: {
                 create: {
-                    title: 'Hello World',
+                    title: 'Welcome',
                     content: 'This is my first post!',
                     published: true,
                 },
